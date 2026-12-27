@@ -1,0 +1,9 @@
+# Godot 4: editor cache and imported files (rebuilt automatically)
+.godot/
+/android/
+
+# Exported builds
+/build/
+
+# Claude Code local settings
+.claude/
